@@ -1,0 +1,970 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Janny Yasmin Torres Rodriguez | Portafolio Profesional</title>
+
+<style>
+:root {
+    --dark: #3E2922;
+    --coffee: #4E342E;
+    --brown: #6F4E37;
+    --cappuccino: #8B634B;
+    --caramel: #C8A27C;
+    --beige: #E8D2B9;
+    --cream: #F3E7D9;
+    --white: #FFF9F2;
+    --text: #3E332B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* NAVEGACIÓN */
+
+nav {
+    background: var(--dark);
+    padding: 17px 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--caramel);
+}
+
+/* PRESENTACIÓN PRINCIPAL */
+
+.hero {
+    background: linear-gradient(130deg, #3E2922, #79563F);
+    color: white;
+    padding: 75px 8%;
+}
+
+.hero-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+}
+
+.photo-container {
+    flex-shrink: 0;
+    width: 290px;
+    height: 350px;
+    border: 5px solid var(--caramel);
+    border-radius: 150px 150px 35px 35px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0,0,0,.3);
+}
+
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 32%;
+}
+
+.hero-info {
+    max-width: 600px;
+}
+
+.hero-info .eyebrow {
+    color: var(--caramel);
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.hero-info h1 {
+    font-size: clamp(32px, 5vw, 49px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-info h2 {
+    color: var(--beige);
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.hero-info p {
+    margin-top: 20px;
+    color: #F1E4D8;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 27px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--caramel);
+    color: var(--dark);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #E0B990;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    color: white;
+    border: 1px solid var(--beige);
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--dark);
+}
+
+/* CONTENEDOR GENERAL */
+
+.container {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+.section {
+    margin-bottom: 35px;
+    background: var(--white);
+    border-radius: 14px;
+    padding: 38px;
+    box-shadow: 0 5px 20px rgba(62,41,34,.07);
+}
+
+.section-title {
+    color: var(--coffee);
+    font-size: 25px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--beige);
+}
+
+.section-description {
+    text-align: justify;
+}
+
+/* SOBRE MÍ */
+
+.about-highlight {
+    margin-top: 20px;
+    padding: 20px;
+    background: var(--cream);
+    border-left: 4px solid var(--caramel);
+    border-radius: 6px;
+}
+
+/* TARJETAS */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    padding: 23px;
+    background: var(--cream);
+    border-radius: 10px;
+    border-left: 4px solid var(--caramel);
+}
+
+.info-card h3 {
+    color: var(--coffee);
+    margin-bottom: 9px;
+}
+
+.info-card .category {
+    color: var(--cappuccino);
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+/* FORMACIÓN */
+
+.education-item {
+    padding: 20px 25px;
+    border-left: 4px solid var(--caramel);
+    margin-bottom: 18px;
+    background: var(--cream);
+    border-radius: 5px;
+}
+
+.education-item h3 {
+    color: var(--coffee);
+}
+
+/* EXPERIENCIA */
+
+.experience {
+    background: var(--cream);
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid var(--cappuccino);
+}
+
+.experience h3 {
+    color: var(--coffee);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.experience ul {
+    padding-left: 22px;
+    margin-top: 12px;
+}
+
+/* COMPETENCIAS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #E8D2B9;
+    color: var(--coffee);
+    padding: 10px 17px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* PROYECTOS */
+
+.project-card {
+    background: var(--cream);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border-left: 5px solid var(--caramel);
+}
+
+.project-card h3 {
+    color: var(--coffee);
+    margin-bottom: 10px;
+}
+
+.project-number {
+    color: var(--cappuccino);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* CONTACTO */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.contact-item {
+    padding: 17px;
+    background: var(--cream);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item strong {
+    display: block;
+    color: var(--coffee);
+    margin-bottom: 5px;
+}
+
+.contact-item a {
+    color: var(--cappuccino);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* REDES SOCIALES */
+
+.social {
+    margin-top: 22px;
+    padding: 20px;
+    background: var(--dark);
+    color: white;
+    border-radius: 10px;
+}
+
+.social a {
+    color: var(--caramel);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* DESCARGA PDF */
+
+.download-area {
+    text-align: center;
+    margin: 40px 0;
+    padding: 35px 20px;
+    background: var(--coffee);
+    border-radius: 13px;
+    color: white;
+}
+
+.download-area h2 {
+    margin-bottom: 10px;
+}
+
+.download-area p {
+    color: var(--beige);
+    margin-bottom: 20px;
+}
+
+.download-btn {
+    background: var(--caramel);
+    color: var(--dark);
+    border: none;
+    padding: 15px 27px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.download-btn:hover {
+    background: #E8C6A5;
+    transform: translateY(-3px);
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: var(--dark);
+    color: var(--beige);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer strong {
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 750px) {
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .photo-container {
+        width: 230px;
+        height: 280px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .cards-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    .section {
+        padding: 24px;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+}
+
+/* IMPRESIÓN Y PDF */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 1.2cm;
+    }
+
+    body {
+        background: white !important;
+        color: #30251F;
+        font-size: 10pt;
+        line-height: 1.45;
+    }
+
+    nav,
+    .download-area,
+    footer,
+    .hero-buttons {
+        display: none !important;
+    }
+
+    .hero {
+        padding: 22px;
+        background: #4E342E !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .hero-content {
+        gap: 25px;
+    }
+
+    .photo-container {
+        width: 145px;
+        height: 175px;
+        border-width: 3px;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .hero-info h1 {
+        font-size: 23pt;
+    }
+
+    .hero-info h2 {
+        font-size: 13pt;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 0;
+    }
+
+    .section {
+        padding: 17px;
+        margin-bottom: 14px;
+        box-shadow: none;
+        border: 1px solid #E2D3C5;
+        break-inside: auto;
+    }
+
+    .info-card,
+    .education-item,
+    .experience,
+    .project-card,
+    .contact-item,
+    .about-highlight {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        break-inside: avoid;
+    }
+
+    .section-title {
+        font-size: 17pt;
+    }
+
+    .skill {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    a {
+        color: inherit !important;
+        text-decoration: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ DE NAVEGACIÓN -->
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#formacion">Formación</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#competencias">Competencias</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- PRESENTACIÓN PRINCIPAL -->
+
+<header class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <div class="photo-container">
+            <img src="foto-janny.jpg"
+                 alt="Fotografía profesional de Janny Yasmin Torres Rodriguez">
+        </div>
+
+        <div class="hero-info">
+
+            <div class="eyebrow">
+                Portafolio profesional
+            </div>
+
+            <h1>Janny Yasmin Torres Rodriguez</h1>
+
+            <h2>Administradora Tecnológica</h2>
+
+            <p>
+                Profesional en formación y tecnóloga en gestión administrativa,
+                con experiencia en presupuesto, compras y logística.
+                Apasionada por la gestión organizacional, la optimización
+                de recursos y el desarrollo de proyectos.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contacto" class="btn btn-primary">
+                    Contactarme
+                </a>
+
+                <a href="#proyectos" class="btn btn-outline">
+                    Conoce mis proyectos
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main class="container">
+
+    <!-- SOBRE MÍ -->
+
+    <section class="section" id="sobre-mi">
+
+        <h2 class="section-title">Sobre mí</h2>
+
+        <div class="section-description">
+
+            <p>
+                Soy Janny Yasmin Torres Rodriguez, tecnóloga en Gestión
+                Administrativa y profesional en Administración Tecnológica
+                de la Institución Universitaria ITM. Cuento con experiencia
+                en análisis presupuestal, compras y logística, áreas en las
+                que he fortalecido mis capacidades de organización,
+                planificación, seguimiento y administración de recursos.
+            </p>
+
+            <br>
+
+            <p>
+                Me identifico con una visión integral de la administración
+                y la tecnología, orientada a la optimización de procesos,
+                la innovación y el cumplimiento de objetivos organizacionales.
+            </p>
+
+        </div>
+
+        <div class="about-highlight">
+
+            <strong>Mi enfoque profesional</strong>
+
+            <p>
+                Es un ciudadano global que cuenta con formación integral,
+                con cualidades éticas y de autonomía para su desarrollo
+                profesional, con capacidad para planear, organizar,
+                dirigir, controlar y evaluar los procesos de gestión
+                del conocimiento, tecnología e innovación, alineándolos
+                con la estrategia para el logro de los objetivos de las
+                organizaciones en las que interviene, lo cual le permite
+                tomar decisiones en contextos complejos, dinámicos e inciertos.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FORMACIÓN ACADÉMICA -->
+
+    <section class="section" id="formacion">
+
+        <h2 class="section-title">Formación Académica</h2>
+
+        <div class="education-item">
+
+            <div class="project-number">FORMACIÓN PROFESIONAL</div>
+
+            <h3>Administración Tecnológica</h3>
+
+            <p>Institución Universitaria ITM</p>
+
+        </div>
+
+        <div class="education-item">
+
+            <div class="project-number">FORMACIÓN TECNOLÓGICA</div>
+
+            <h3>Tecnología en Gestión Administrativa</h3>
+
+            <p>Formación tecnológica en gestión administrativa.</p>
+
+        </div>
+
+    </section>
+
+    <!-- DIPLOMADOS -->
+
+    <section class="section" id="diplomados">
+
+        <h2 class="section-title">Diplomados y Formación Complementaria</h2>
+
+        <div class="cards-grid">
+
+            <div class="info-card">
+
+                <div class="category">Diplomado</div>
+
+                <h3>Excel Intermedio</h3>
+
+                <p>
+                    Formación orientada al manejo de herramientas
+                    de Excel para el análisis y organización de información.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <div class="category">Diplomado</div>
+
+                <h3>Estrategias de Marketing Digital</h3>
+
+                <p>
+                    Formación complementaria en estrategias y herramientas
+                    de marketing digital.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCIA PROFESIONAL -->
+
+    <section class="section" id="experiencia">
+
+        <h2 class="section-title">Experiencia Profesional</h2>
+
+        <div class="experience">
+
+            <div class="project-number">EXPERIENCIA LABORAL</div>
+
+            <h3>Analista de Presupuesto, Compras y Logística</h3>
+
+            <p>
+                Experiencia en procesos de gestión administrativa,
+                seguimiento presupuestal, compras y coordinación logística.
+            </p>
+
+            <br>
+
+            <strong>Áreas de experiencia:</strong>
+
+            <ul>
+                <li>Planeación, seguimiento y control presupuestal.</li>
+                <li>Gestión de compras y adquisición de bienes y servicios.</li>
+                <li>Administración y optimización de recursos.</li>
+                <li>Coordinación y apoyo a procesos logísticos.</li>
+                <li>Seguimiento de procesos administrativos y operativos.</li>
+                <li>Organización y análisis de información financiera.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- COMPETENCIAS -->
+
+    <section class="section" id="competencias">
+
+        <h2 class="section-title">Competencias Profesionales</h2>
+
+        <div class="skills">
+
+            <span class="skill">Gestión presupuestal</span>
+            <span class="skill">Compras</span>
+            <span class="skill">Logística</span>
+            <span class="skill">Gestión administrativa</span>
+            <span class="skill">Excel intermedio</span>
+            <span class="skill">Planificación</span>
+            <span class="skill">Organización</span>
+            <span class="skill">Control de recursos</span>
+            <span class="skill">Gestión tecnológica</span>
+            <span class="skill">Innovación</span>
+            <span class="skill">Marketing digital</span>
+            <span class="skill">Gestión de procesos</span>
+
+        </div>
+
+    </section>
+
+    <!-- PROYECTOS Y METAS -->
+
+    <section class="section" id="proyectos">
+
+        <h2 class="section-title">Proyectos y Metas Profesionales</h2>
+
+        <p>
+            Mi crecimiento profesional está orientado al aprendizaje
+            continuo, el liderazgo y la posibilidad de asumir nuevos
+            retos que contribuyan al desarrollo de las organizaciones.
+        </p>
+
+        <br>
+
+        <div class="project-card">
+
+            <div class="project-number">PROYECTO 01</div>
+
+            <h3>Realizar una Maestría en la Universidad EAFIT</h3>
+
+            <p>
+                Continuar fortaleciendo mi formación académica mediante
+                la realización de una maestría en la Universidad EAFIT,
+                ampliando mis conocimientos y capacidades estratégicas
+                para afrontar nuevos desafíos profesionales.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-number">PROYECTO 02</div>
+
+            <h3>Asumir una Coordinación de Desarrollo Estudiantil</h3>
+
+            <p>
+                Alcanzar un cargo de coordinación dentro del área de
+                Desarrollo Estudiantil de la institución en la que trabajo,
+                asumiendo nuevos retos de liderazgo, dirección de equipos,
+                planeación estratégica y gestión organizacional.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-number">PROYECTO 03</div>
+
+            <h3>Desarrollo y Crecimiento Profesional</h3>
+
+            <p>
+                Consolidar mi trayectoria profesional integrando la
+                administración, la tecnología y la innovación para
+                aportar soluciones, mejorar procesos y generar valor
+                en las organizaciones.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section class="section" id="contacto">
+
+        <h2 class="section-title">Contacto</h2>
+
+        <p>
+            Estoy abierta a nuevas oportunidades profesionales,
+            proyectos y espacios de crecimiento.
+        </p>
+
+        <br>
+
+        <div class="contact-grid">
+
+            <div class="contact-item">
+
+                <strong>Nombre completo</strong>
+
+                Janny Yasmin Torres Rodriguez
+
+            </div>
+
+            <div class="contact-item">
+
+                <strong>Celular</strong>
+
+                <a href="tel:+573148064314">
+                    314 806 4314
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <strong>Correo electrónico</strong>
+
+                <a href="mailto:jannytorres250325@gmail.com">
+                    jannytorres250325@gmail.com
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <strong>Edad</strong>
+
+                30 años
+
+            </div>
+
+            <div class="contact-item">
+
+                <strong>Dirección</strong>
+
+                Calle 64 #115
+
+            </div>
+
+            <div class="contact-item">
+
+                <strong>Perfil profesional</strong>
+
+                Administradora Tecnológica
+
+            </div>
+
+        </div>
+
+        <div class="social">
+
+            <strong>Redes sociales</strong>
+
+            <p>
+                Encuéntrame como:
+                <a href="https://www.instagram.com/janniitorres/"
+                   target="_blank" rel="noopener noreferrer">
+                    @janniitorres
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXPORTAR A PDF -->
+
+    <div class="download-area">
+
+        <h2>Mi portafolio profesional</h2>
+
+        <p>
+            Puedes descargar y guardar una copia de mi portafolio
+            en formato PDF.
+        </p>
+
+        <button class="download-btn" onclick="descargarPDF()">
+            ↓ Descargar portafolio en PDF
+        </button>
+
+    </div>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <p>
+        <strong>Janny Yasmin Torres Rodriguez</strong>
+    </p>
+
+    <p>
+        Administradora Tecnológica
+    </p>
+
+    <p>
+        Presupuesto | Compras | Logística
+    </p>
+
+    <p style="margin-top:15px; font-size:12px;">
+        © 2026 - Portafolio Profesional
+    </p>
+
+</footer>
+
+<!-- FUNCIÓN PARA EXPORTAR PDF -->
+
+<script>
+
+function descargarPDF() {
+
+    const tituloAnterior = document.title;
+
+    document.title = "Portafolio_Profesional_Janny_Torres";
+
+    window.print();
+
+    document.title = tituloAnterior;
+
+}
+
+</script>
+
+</body>
+</html>
